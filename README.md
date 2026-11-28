@@ -18,7 +18,7 @@ In Claude Code, run the following commands.
 /plugin install earthquake-watch@opzero
 ```
 
-In Claude chat or Cowork, open the installed plugin’s **Connectors** tab and connect the listed service. The hosted service uses public data and requires no sign in. Then ask a question or name a skill.
+In Claude chat or Cowork, open the installed plugin’s **Connectors** tab and connect the listed service. The data is public, but the hosted service requires a free OpZero account: when you connect, sign in, or choose Sign Up on the OpZero sign-in screen. Then ask a question or name a skill.
 
 ## Skills
 
